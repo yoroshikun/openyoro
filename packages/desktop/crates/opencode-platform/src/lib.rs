@@ -3,7 +3,7 @@
 //! Collects platform-facing primitives so feature crates depend on value types and standalone
 //! helpers rather than reaching into `apps/desktop` globals:
 //! - [`wall`]: process wall clock (`wall_ms`), with headless `--clock` support.
-//! - [`telemetry`]: local OTLP/HTTP trace helpers for launch, session open, and stream latency.
+//! - [`telemetry`]: no-op stubs (openyoro removes trace export).
 //! - [`askpass`]: `SSH_ASKPASS` loopback helper entrypoint.
 //! - [`web_fetch`]: cached unauthenticated web GET for images and favicons (native + wasm32).
 //! - [`host`]: [`PlatformPaths`] and [`PlatformInfo`] value descriptors.
