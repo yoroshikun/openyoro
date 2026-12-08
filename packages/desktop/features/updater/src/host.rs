@@ -245,8 +245,10 @@ enum HostGate {
 }
 
 impl HostGate {
+    /// Always `false`: openyoro builds never self-update, which would replace them with upstream's.
     fn allowed(self) -> bool {
-        matches!(self, Self::Policy(d) if d.allowed())
+        let _ = self;
+        false
     }
 
     const fn as_str(self) -> &'static str {
